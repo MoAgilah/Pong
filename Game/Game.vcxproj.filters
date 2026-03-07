@@ -88,6 +88,12 @@
     <Filter Include="Resource Files\Previews">
       <UniqueIdentifier>{e6c93cc6-77f8-42de-bed8-11f3f318ac99}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Resource Files\Previews\Screenshots">
+      <UniqueIdentifier>{2a614906-45de-45fe-84dc-09a24a2d0476}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Previews\Gifs">
+      <UniqueIdentifier>{6d19d60a-e66d-4fce-b2aa-36bb0e1cc531}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Code\main.cpp">
@@ -244,28 +250,43 @@
       <Filter>Resource Files\Texture</Filter>
     </Image>
     <Image Include="Preview\Screenshots\DiffSelect.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
     <Image Include="Preview\Screenshots\Loading.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
     <Image Include="Preview\Screenshots\ModeSelect.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
     <Image Include="Preview\Screenshots\PracticeMode.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
     <Image Include="Preview\Screenshots\SideSelect.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
     <Image Include="Preview\Screenshots\Title.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
     <Image Include="Preview\Screenshots\TwoSideSelect.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
     <Image Include="Preview\Screenshots\VsMode.jpeg">
-      <Filter>Resource Files\Previews</Filter>
+      <Filter>Resource Files\Previews\Screenshots</Filter>
+    </Image>
+    <Image Include="Preview\GIFs\PracticeMode.gif">
+      <Filter>Resource Files\Previews\Gifs</Filter>
+    </Image>
+    <Image Include="Preview\GIFs\VsMode.gif">
+      <Filter>Resource Files\Previews\Gifs</Filter>
+    </Image>
+    <Image Include="Preview\Screenshots\CountDown.jpeg">
+      <Filter>Resource Files\Previews\Screenshots</Filter>
+    </Image>
+    <Image Include="Preview\Screenshots\PauseMenu.jpeg">
+      <Filter>Resource Files\Previews\Screenshots</Filter>
+    </Image>
+    <Image Include="Preview\Screenshots\Winner.jpeg">
+      <Filter>Resource Files\Previews\Screenshots</Filter>
     </Image>
   </ItemGroup>
   <ItemGroup>
