@@ -1,7 +1,7 @@
 #pragma once
 
 #include <GameObjects/GameObject.h>
-#include <Utilities/Vector.h>
+#include <Utilities/Vector2.h>
 #include <string>
 
 enum WallOrientation

@@ -96,7 +96,7 @@ bool Player::Intersects(IDynamicGameObject* obj, float& tFirst, float& tLast)
 	bool col = false;
 	if (DynamicGameObject::Intersects(obj, tFirst, tLast))
 	{
-		DECL_GET_ENSURE_VALID_RET(ball, dynamic_cast<Ball*>(obj), false);
+		DECL_GET_OR_RETURN_VAL(ball, dynamic_cast<Ball*>(obj), false);
 
 		if (m_collidedWithBall)
 		{
@@ -339,8 +339,8 @@ bool AutomatedPlayer::ShouldReactToBall(const Vector2f& ballVel)
 
 Player* AutomatedPlayer::GetOpponent()
 {
-	DECL_GET_ENSURE_VALID_RET(gameMgr, GameManager::Get(), nullptr);
-	DECL_GET_ENSURE_VALID_RET(scene, gameMgr->GetScene(), nullptr);
+	DECL_GET_OR_RETURN_VAL(gameMgr, GameManager::Get(), nullptr);
+	DECL_GET_OR_RETURN_VAL(scene, gameMgr->GetScene(), nullptr);
 
 	switch (GetPlayerID())
 	{

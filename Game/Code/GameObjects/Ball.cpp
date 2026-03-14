@@ -61,7 +61,7 @@ bool Ball::Intersects(IDynamicGameObject* obj, float& tFirst, float& tLast)
 	bool col = false;
 	if (DynamicGameObject::Intersects(obj, tFirst, tLast))
 	{
-		DECL_GET_ENSURE_VALID_RET(ply, dynamic_cast<Player*>(obj), false);
+		DECL_GET_OR_RETURN_VAL(ply, dynamic_cast<Player*>(obj), false);
 		if (m_collidedWithPaddle)
 		{
 			OnCollisionStay(obj);
