@@ -36,7 +36,7 @@ void MainState::ProcessInputs()
 void MainState::Update(float deltaTime)
 {
 	ENSURE_VALID(m_gameMgr);
-	m_gameMgr->GetTimer().Update(deltaTime);
+	m_gameMgr->GetGameTimer().Update(deltaTime);
 	m_gameMgr->CheckInView();
 
 	DECL_GET_OR_RETURN(scene, m_gameMgr->GetScene());
