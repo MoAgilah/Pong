@@ -1,157 +1,99 @@
 # Pong
 
-A lightweight **C++ arcade game recreation** built using **SFML** and structured as a practical demonstration of the **SFMLEngine** framework.
+A modern C++ application that demonstrates layered game architecture, modular gameplay systems and reusable engine integration.
 
-The project recreates classic Pong gameplay while focusing on real-time input handling, collision detection, ball physics, scoring systems, and modular object-oriented game architecture.
+Pong is built as an application layer on top of EngineSFMLBackend and EngineInterface, showcasing how gameplay systems can remain independent from rendering and platform technologies. Rather than embedding engine functionality directly into gameplay code, the project organises states, scenes, AI, physics and match management into modular systems that leverage reusable engine services through clean architectural boundaries.
 
----
-
-## 🎥 Preview
-
-<table>
-  <tr>
-    <td align="center"><strong>VS Mode</strong></td>
-    <td align="center"><strong>Practice Mode</strong></td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/MoAgilah/Pong/blob/master/Game/Preview/GIFs/VsMode.gif?raw=true" width="360">
-    </td>
-    <td align="center">
-      <img src="https://github.com/MoAgilah/Pong/blob/master/Game/Preview/GIFs/PracticeMode.gif?raw=true" width="360">
-    </td>
-  </tr>
-</table>
+The project focuses on software engineering rather than game complexity, demonstrating how a simple game can be structured using scalable architecture, separation of concerns and reusable application frameworks.
 
 ---
 
-## 🧠 Overview
+## The Engineering Problem
 
-Pong demonstrates how a simple arcade game can be built on top of a reusable C++ game engine architecture.
+Many small games evolve into tightly coupled applications where gameplay, rendering, input handling and framework code become intertwined. As projects grow, this coupling makes features more difficult to extend, test and maintain.
 
-The project validates key engine systems such as windowing, rendering, keyboard input, timing, game state flow, collision handling, and object updates within a small and contained codebase.
-
----
-
-## ⚙️ Key Features
-
-- Paddle movement and keyboard controls
-- Ball physics and collision detection
-- Real-time score tracking
-- Adjustable gameplay mechanics
-- Player vs Player, Player vs AI, AI vs AI, and Practice modes
-- Practice mode with wall-based rally tracking
-- Modular object-oriented game architecture
-- SFML rendering integration through SFMLEngine
-- Menu, loading, gameplay, and pause state flow
+Pong addresses this challenge by separating gameplay systems from engine implementation. The application builds upon reusable engine abstractions provided by EngineSFMLBackend and EngineInterface, allowing gameplay logic, state management and AI systems to evolve independently of the underlying rendering and platform technologies.
 
 ---
 
-## 🤖 AI & Gameplay Modes
+## Application Architecture
 
-The game includes multiple gameplay modes to test both player interaction and automated behaviour:
+<p align="center">
+  <img width="700" alt="pong diagram" src="https://github.com/user-attachments/assets/e27b403c-6324-4559-8c9c-89fd914fd984" />
+</p>
 
-- **Player vs Player**
-- **Player vs AI**
-- **AI vs AI**
-- **Player vs Wall** / Practice Mode
-
-AI behaviour can adjust shot selection and gameplay responses based on match flow, allowing the project to demonstrate simple decision-making systems alongside classic Pong mechanics.
+The application is organised into modular gameplay layers responsible for state management, scene composition, gameplay systems and supporting utilities. Beneath the application layer, EngineSFMLBackend and EngineInterface are integrated as Git submodules, providing reusable engine services while remaining separate from gameplay implementation.
 
 ---
 
-## 🧱 Architecture
+## Architecture Goals
 
-The project is structured using modular C++ classes to separate gameplay logic, input handling, rendering, collision detection, and scoring systems.
+The project was designed to demonstrate:
 
-Pong is built on top of the `SFMLEngine` framework, using its engine interface layer for rendering, input, and windowing rather than directly coupling gameplay code to SFML.
+- Modular gameplay architecture
+- Layered application design
+- Separation of gameplay and engine systems
+- State-driven application flow
+- Reusable gameplay components
+- AI integration
+- Scalable application structure
 
-```text
-Pong/
-├── Game/
-│   ├── Code/        → Game-specific source code
-│   ├── Resources/   → Game-specific assets
-│   └── Preview/     → Screenshots and GIFs
-├── SFMLEngine/       → Engine submodule
-└── README.md
-```
+Although demonstrated through a Pong implementation, these engineering principles are transferable to larger game projects, simulation software and other interactive C++ applications.
 
 ---
 
-## 🛠 Technologies
+## Key Features
 
-- C++
-- SFML
-- Visual Studio
-- SFMLEngine
-- Object-oriented programming
-- Real-time gameplay systems
-- Collision detection
-
----
-
-## 🚀 Build & Run
-
-### Clone with Submodules
-
-```bash
-git clone https://github.com/MoAgilah/Pong.git
-cd Pong
-git submodule update --init --recursive
-```
-
-### Build
-
-1. Open the Visual Studio solution.
-2. Select **Debug** or **Release**.
-3. Build and run the project.
-
-A standalone executable is also available in the repository download section.
+- Layered gameplay architecture built on reusable engine modules
+- Modular application states and scene management
+- Human and AI-controlled gameplay
+- Reusable collision and physics systems
+- Match management and scoring systems
+- Git submodule integration with EngineSFMLBackend and EngineInterface
+- Extensible architecture supporting additional gameplay modes and features
 
 ---
 
-## 🏓 Screenshots
+## Technologies & Engineering Practices
 
-<table>
-  <tr>
-    <td align="center">
-      <strong>Title Screen</strong><br>
-      <img src="https://raw.githubusercontent.com/MoAgilah/Pong/master/Game/Preview/Screenshots/Title.jpeg" width="250">
-    </td>
-    <td align="center">
-      <strong>Loading Screen</strong><br>
-      <img src="https://raw.githubusercontent.com/MoAgilah/Pong/master/Game/Preview/Screenshots/Loading.jpeg" width="250">
-    </td>
-    <td align="center">
-      <strong>Mode Selection</strong><br>
-      <img src="https://raw.githubusercontent.com/MoAgilah/Pong/master/Game/Preview/Screenshots/ModeSelect.jpeg" width="250">
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>Difficulty Selection</strong><br>
-      <img src="https://raw.githubusercontent.com/MoAgilah/Pong/master/Game/Preview/Screenshots/DiffSelect.jpeg" width="250">
-    </td>
-    <td align="center">
-      <strong>Side Selection</strong><br>
-      <img src="https://raw.githubusercontent.com/MoAgilah/Pong/master/Game/Preview/Screenshots/SideSelect.jpeg" width="250">
-    </td>
-    <td align="center">
-      <strong>Practice Mode</strong><br>
-      <img src="https://raw.githubusercontent.com/MoAgilah/Pong/master/Game/Preview/Screenshots/PracticeMode.jpeg" width="250">
-    </td>
-  </tr>
-</table>
+### Development
+
+- C++20
+- SFML 3
+- Visual Studio 2022
+- Git
+- Git Submodules
+
+### Engineering Practices
+
+- Layered Architecture
+- Modular Gameplay Systems
+- Separation of Concerns
+- State-Driven Design
+- Scene Management
+- Artificial Intelligence
+- Object-Oriented Design
+- Composition
+- Reusable Components
+- Engine Integration
 
 ---
 
-## 🔭 Future Work
+## Architecture Highlights
 
-- Sound effects and music
-- Improved AI opponent behaviour
-- Multiplayer support
-- Improved physics tuning
-- Particle and visual effects
-- Additional backend experiments through SFMLEngine
+- Gameplay systems isolated from rendering implementation
+- State and scene driven application architecture
+- Modular AI, physics and match management
+- Reusable gameplay components
+- Clean separation between application, engine and backend layers
+- EngineSFMLBackend and EngineInterface integrated as reusable submodules
+
+---
+
+## Engineering Outcome
+
+Pong demonstrates how a modern C++ application can be developed on top of a reusable engine architecture while maintaining clear separation between gameplay and engine functionality.
+
+By building upon EngineSFMLBackend and EngineInterface, the application focuses entirely on gameplay systems, AI, physics and user interaction while relying on reusable engine services for rendering, input and platform functionality. This layered approach improves maintainability, encourages code reuse and provides a scalable foundation for larger game projects.
 
 ---
